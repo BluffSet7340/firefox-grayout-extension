@@ -1,6 +1,6 @@
 # GrayOut
 
-This Firefox extension applies the B&W filter (or grayscale) to either explicitly defined websites or globally to all websites. Use this to make browsing less addictive!!!
+This Firefox extension applies the grayscale filter to either explicitly defined websites or globally to all websites. Use this to make browsing less addictive!!!
 
 ## Technologies
 
@@ -33,7 +33,7 @@ To validate the extension created by Codex, I created 7 test cases to verify the
 
 - Focus on thoroughly testing all features of the application to ensure any unexpected behaviors are rooted out before deployment.
 
-- 5.6 Terra at medium effort was suitable for creating the extension based on the requirements, requiring minimal changes to the initial implementation. One such example is a website requiring a reload after clicking on the button to make it Black and White. However, I would not use this for heavier, complex projects since this extension was enough to exhaust my limits.
+- 5.6 Terra at medium effort was suitable for creating the extension based on the requirements, requiring minimal changes to the initial implementation. One such example is a website requiring a reload after clicking on the button to make it grayscale. However, I would not use this for heavier, complex projects since this extension was enough to exhaust my limits.
 
 ## Future Work (Improvements)
 
